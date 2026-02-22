@@ -1,0 +1,21 @@
+{
+  "name": "dev-toolkit",
+  "version": "1.0.0",
+  "description": "Development toolkit: planning, research, batch operations, code simplification, refactoring, and context management.",
+  "author": "architg",
+  "components": {
+    "commands": 10,
+    "skills": 7,
+    "agents": 5,
+    "hooks": 2
+  },
+  "dependencies": {
+    "optional": {
+      "ruff": "Python formatting (or black as fallback)",
+      "prettier": "TypeScript/JavaScript/CSS/Markdown formatting",
+      "sbt": "Scala formatting (scalafmtAll)",
+      "mvn": "Java formatting (fmt-maven-plugin)"
+    }
+  },
+  "tags": ["planning", "refactoring", "simplification", "context-management"]
+}

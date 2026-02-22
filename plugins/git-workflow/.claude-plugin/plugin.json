@@ -1,0 +1,12 @@
+{
+  "name": "git-workflow",
+  "version": "1.0.0",
+  "description": "Git workflow automation: smart commits, PR creation, code review, and security guards.",
+  "author": "architg",
+  "components": {
+    "commands": 7,
+    "agents": 1,
+    "hooks": 2
+  },
+  "tags": ["git", "pr", "code-review", "security"]
+}

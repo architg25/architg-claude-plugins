@@ -1,0 +1,10 @@
+{
+  "name": "spotify-platform",
+  "version": "1.0.0",
+  "description": "Spotify platform engineering skills: Apollo, Backstage, Kubernetes, ML serving, experimentation, data endpoints, and more.",
+  "author": "architg",
+  "components": {
+    "skills": 13
+  },
+  "tags": ["spotify", "apollo", "kubernetes", "ml", "experimentation", "backstage"]
+}

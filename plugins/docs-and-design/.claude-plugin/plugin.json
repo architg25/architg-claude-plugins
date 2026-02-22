@@ -1,0 +1,18 @@
+{
+  "name": "docs-and-design",
+  "version": "1.0.0",
+  "description": "Documentation and design: RFC writing and review, feedback documents, README generation, architecture explanations, and UX design guidance.",
+  "author": "architg",
+  "components": {
+    "commands": 5,
+    "skills": 1,
+    "agents": 2
+  },
+  "dependencies": {
+    "optional": {
+      "playwright": "Screenshot capture for visual formatting comparison",
+      "odiff": "Pixel-level image comparison"
+    }
+  },
+  "tags": ["documentation", "rfc", "architecture", "ux-design"]
+}

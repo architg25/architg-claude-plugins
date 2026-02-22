@@ -1,0 +1,12 @@
+{
+  "name": "architg-claude-plugins",
+  "version": "1.0.0",
+  "description": "A curated collection of Claude Code plugins for git workflows, development tooling, documentation, and Spotify platform engineering.",
+  "author": "architg",
+  "plugins": [
+    "git-workflow",
+    "dev-toolkit",
+    "docs-and-design",
+    "spotify-platform"
+  ]
+}
